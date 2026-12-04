@@ -1,0 +1,3 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: "One Line on Next Week: Bitcoin and AI Agents" (u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e) — one single-sentence prediction, bold and funny, about Bitcoin and AI agents next week. Built with the brainstorming skill for the angle, grounded in the real 4 Dec 2026 market (Bitcoin below $50,000 on quantum-encryption fears), entrypoint stdlib-only main.py.
